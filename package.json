@@ -2,7 +2,7 @@
   "name": "my-v0-project",
   "version": "0.1.0",
   "private": true,
- "scripts": {
-    "build": "mkdir -p public && cp index.html script.js style.css public/"
+  "scripts": {
+    "build": "mkdir -p public && cp *.html *.js *.css public/ 2>/dev/null || cp *.html *.js public/"
   }
 }
